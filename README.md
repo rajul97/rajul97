@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Rajul Gupta, CompTIA Security+ certified MSc student in London, open to junior SOC roles. MITRE ATT&CK tactics with the techniques covered in my labs highlighted: T1190 and T1566 initial access, T1059 execution, T1110 credential access, T1046 discovery and T1498 impact.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v2.svg">
+  <img src="assets/banner-light-v2.svg" width="100%" alt="Rajul Gupta, CompTIA Security+ certified MSc student in London, open to junior SOC roles. MITRE ATT&CK tactics with the techniques covered in my labs highlighted: T1190 and T1566 initial access, T1059 execution, T1110 credential access, T1046 discovery and T1498 impact.">
 </picture>
 
 # Junior SOC analyst candidate in London
