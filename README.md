@@ -49,18 +49,29 @@ My portfolio is also a game. Walk a rainy London street at night and step into b
 
 ## Certifications
 
+19 certifications. Full details, with credential IDs, are on my [portfolio](https://rajul97.github.io/#certs).
+
 | Year | Certification | Issuer |
 |---|---|---|
-| 2026 | Docker Foundations Professional | Docker, Inc. |
-| 2026 | ACT Security e-Learning | Counter Terrorism Policing and SIA |
-| 2025 | Junior Cybersecurity Analyst | Cisco |
+| 2026 | Fortinet Certified Associate in Cybersecurity | Fortinet |
+| 2026 | Introduction to Critical Infrastructure Protection | OPSWAT Academy |
+| 2026 | ACT Security e-Learning | NaCTSO, Counter Terrorism Policing and SIA |
+| 2026 | Docker Foundations Professional Certificate | Docker, Inc. |
+| 2026 | Learning Docker | LinkedIn Learning |
+| 2026 | Cisco Network Security: Core Security Concepts | LinkedIn Learning |
+| 2026 | Advanced Cybersecurity Techniques | Learnbay |
+| 2026 | Cybersecurity and Information Security Essentials | Learnbay |
+| 2025 | Executive Certification in Cyber Security and Ethical Hacking | iHUB DivyaSampark, IIT Roorkee |
+| 2025 | Ethical Hacking and Penetration Testing Module | Learnbay |
+| 2025 | Junior Cybersecurity Analyst Career Path | Cisco |
 | 2025 | Ethical Hacker | Cisco |
-| 2025 | Cloud Cybersecurity Certificate | Google |
+| 2025 | Google Cloud Cybersecurity Certificate | Google |
+| 2025 | The Basics of Google Cloud Compute | Google |
 | 2025 | Networking Fundamentals on Google Cloud | Google |
-| 2025 | Protect Sensitive Data with Cloud DLP | Google |
-| 2025 | Network Security | The Open University |
+| 2025 | Protect Sensitive Data with Data Loss Prevention | Google |
 | 2025 | Cybersecurity Fundamentals | IBM |
-| 2025 | English C1 Advanced | EF SET |
+| 2025 | Network Security | The Open University |
+| 2025 | EF SET English Certificate, C1 Advanced (70/100) | EF SET |
 
 ## Get in touch
 
