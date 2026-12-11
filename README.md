@@ -5,32 +5,45 @@
 
 # SOC analyst in London: threat detection, SIEM and incident response
 
-I'm Rajul Gupta, an MSc Cybersecurity and Digital Forensics student at the University of Wales Trinity Saint David, London. I build home labs, attack them with Kali Linux, and write the Wazuh and Splunk detections that catch those attacks, mapped to MITRE ATT&CK. Before security I worked as a React Native developer, so I know how the applications I'm protecting are built and deployed.
+I'm Rajul. I run a small SOC at home: Kali Linux on one side, Wazuh and Splunk on the other. I attack my own machines, then write the Wazuh rules and Splunk searches that catch those attacks. I'm doing an MSc in Cybersecurity and Digital Forensics at the University of Wales Trinity Saint David in London.
 
-**Looking for:** SOC Analyst, Security Analyst or Cloud Security roles in the UK. I have the right to work in the UK.
+I came to security from software. In 2024 I was shipping React Native apps on Firebase and Google Cloud, so I know how the applications I'm now defending get built and deployed.
 
-[Portfolio](https://rajul97.github.io/) · [3D portfolio game](https://rajul97.github.io/london-ghost-signal/) · [LinkedIn](https://linkedin.com/in/rajul-gupta-5b87a0188/) · [Email](mailto:rajulgupta97@gmail.com) · [Stack Overflow](https://stackoverflow.com/users/29157714/rajul-gupta)
+I'm looking for SOC Analyst, Security Analyst or Cloud Security roles in the UK, and I have the right to work here.
+
+[Portfolio](https://rajul97.github.io/) · [3D portfolio](https://rajul97.github.io/london-ghost-signal/) · [LinkedIn](https://linkedin.com/in/rajul-gupta-5b87a0188/) · [Email](mailto:rajulgupta97@gmail.com) · [Stack Overflow](https://stackoverflow.com/users/29157714/rajul-gupta)
+
+## What I'm working on now
+
+- Finishing my MSc at UWTSD London, with blue-team exercises, CTFs and forensics coursework.
+- Improving [ThreatIQ](https://github.com/rajul97/ThreatIQ), my threat-intel tool. Next on the list are Docker deployment, STIX export and tests for the IOC extractor.
+- Planning the next round of my home lab: Sysmon on a Windows victim, so I can practise detecting credential dumping (T1003).
+- Recent certifications: Fortinet Certified Associate in Cybersecurity and OPSWAT Critical Infrastructure Protection (both March 2026).
 
 ## Featured security projects
 
 | Project | What it shows | Built with |
 |---|---|---|
-| **[ThreatIQ](https://github.com/rajul97/ThreatIQ)** | Paste an IOC or a log line and get enrichment from 10 threat-intel feeds, ATT&CK mapping, Sigma rules and a PDF report | Python, Flask, Claude API, JWT, SQLite |
-| **[Home SOC Lab](https://github.com/rajul97/home-soc-lab)** | Five attacks from Kali detected by Wazuh and investigated in Splunk, with custom rules and a dashboard | Wazuh, Splunk, Metasploit, Hydra, SQLMap |
-| **[SecureLab Lite](https://github.com/rajul97/SecureLab-Lite-1)** | Found an SSH weakness with Nmap, hardened Ubuntu and Windows 10, then proved the fix with a re-scan | VMware, Nmap, Linux and Windows hardening |
-| **[Phishing email analysis](https://github.com/rajul97/task2-phishing-email-analysis)** | A full investigation: SPF, DKIM and DMARC failures, a look-alike domain, IOCs and response steps | Email headers, MXToolbox |
-| **[Network Traffic Analyzer](https://github.com/rajul97/Network-Traffic-Analyzer)** | A small intrusion detector that flags SYN floods and port scans from live traffic | Python, Scapy |
-| **[MFA Auth System](https://github.com/rajul97/MFA)** | TOTP multi-factor login with QR enrolment, backup codes, rate limiting and an audit log | Python, pyotp |
+| [ThreatIQ](https://github.com/rajul97/ThreatIQ) | Paste an IP, hash or log line and get enrichment from 10 threat-intel feeds, MITRE ATT&CK mapping, Sigma rules and a PDF report | Python, Flask, Claude API, JWT, SQLite |
+| [Home SOC Lab](https://github.com/rajul97/home-soc-lab) | Five attacks from Kali, each detected by Wazuh and investigated in Splunk, with four custom rules and a dashboard | Wazuh, Splunk, Metasploit, Hydra, SQLMap |
+| [SecureLab Lite](https://github.com/rajul97/SecureLab-Lite-1) | I found SSH accepting passwords, hardened Ubuntu and Windows 10, then proved the fix with a second scan | VMware, Nmap, Linux and Windows hardening |
+| [Phishing email analysis](https://github.com/rajul97/task2-phishing-email-analysis) | A PayPal look-alike email traced through failed SPF, DKIM and DMARC checks, with IOCs and response steps | Email headers, MXToolbox |
+| [Network Traffic Analyzer](https://github.com/rajul97/Network-Traffic-Analyzer) | A small intrusion detector that flags SYN floods and port scans from live traffic | Python, Scapy |
+| [MFA Auth System](https://github.com/rajul97/MFA) | TOTP login with QR enrolment, backup codes, rate limiting and an audit log | Python, pyotp |
+
+## Something I learned the hard way
+
+The first time I scanned my lab with Nmap, Wazuh raised more than 660 alerts for that one scan. Every alert was correct, and none of them helped, because an analyst can't read 660 alerts about the same event. So I wrote parent rules that group the noise into one alert with a clear name, like "SSH Brute Force Attack Detected" in place of hundreds of separate failed logins. Since then I judge a rule by whether someone could act on it at 3am.
 
 <a href="https://rajul97.github.io/london-ghost-signal/"><img src="https://raw.githubusercontent.com/rajul97/london-ghost-signal/main/img/og.jpg" width="100%" alt="London: Ghost Signal, my portfolio as a 3D game. A rainy night-time London street where each building opens one of my projects."></a>
 
-My portfolio is also a game. Walk a rainy London street at night and step into buildings to open each project: **[play London: Ghost Signal](https://rajul97.github.io/london-ghost-signal/)**.
+I also turned my portfolio into a game. You walk a rainy London street at night and go into buildings to open each project. If you'd rather skim, there's a plain mode too: [play London: Ghost Signal](https://rajul97.github.io/london-ghost-signal/).
 
 ## Skills
 
 | Area | Tools and techniques |
 |---|---|
-| Detection and monitoring | Wazuh, Splunk (SPL, dashboards), Wireshark, custom detection rules, alert triage, MITRE ATT&CK mapping, Sigma |
+| Detection and monitoring | Wazuh, Splunk (SPL and dashboards), Wireshark, custom detection rules, alert triage, MITRE ATT&CK mapping, Sigma |
 | Offensive testing | Kali Linux, Nmap, Metasploit, Hydra, SQLMap, Burp Suite, Nessus |
 | Identity and access | SailPoint IAM, Active Directory, MFA, RBAC, Zero Trust |
 | Cloud and infrastructure | AWS, Azure, Google Cloud, Firebase, Docker, Linux hardening |
@@ -41,15 +54,15 @@ My portfolio is also a game. Walk a rainy London street at night and step into b
 
 | When | Role | What I did |
 |---|---|---|
-| 2026 to now | **MSc Cybersecurity and Digital Forensics**, UWTSD London | Blue-team exercises, CTFs, threat intelligence, digital forensics and malware analysis |
-| Jul to Sep 2025 | **Associate Security Consultant (intern)**, Seth Champaran House | Vulnerability assessment and VAPT, system hardening, secure web deployment |
-| Apr to Jun 2025 | **Associate Security Consultant (intern)**, Diaas | SailPoint IAM, Active Directory, MFA and RBAC, threat modelling, OSINT, security policy |
-| Feb to Aug 2024 | **Frontend Developer**, WebMobril Gaming Studioz | React Native apps on Firebase and GCP, DNS, live deployments and CI/CD |
-| Jul to Dec 2023 | **Data Associate**, Relay Human Cloud | Data filtering, Excel reporting, lead analytics |
+| 2026 to now | MSc Cybersecurity and Digital Forensics, UWTSD London | Blue-team exercises, CTFs, threat intelligence, digital forensics and malware analysis |
+| Jul to Sep 2025 | Associate Security Consultant (intern), Seth Champaran House | Vulnerability assessments and VAPT on client web infrastructure, plus system hardening |
+| Apr to Jun 2025 | Associate Security Consultant (intern), Diaas | SailPoint access reviews, MFA and RBAC rollout, Zero Trust design, threat modelling and OSINT |
+| Feb to Aug 2024 | Frontend Developer, WebMobril Gaming Studioz | React Native apps on Firebase and GCP, DNS changes and live deployments |
+| Jul to Dec 2023 | Data Associate, Relay Human Cloud | Data filtering, Excel reporting and lead analytics |
 
 ## Certifications
 
-19 certifications. Full details, with credential IDs, are on my [portfolio](https://rajul97.github.io/#certs).
+I hold 19. My [portfolio](https://rajul97.github.io/#certs) lists credential IDs where the issuer gives one.
 
 | Year | Certification | Issuer |
 |---|---|---|
@@ -73,8 +86,12 @@ My portfolio is also a game. Walk a rainy London street at night and step into b
 | 2025 | Network Security | The Open University |
 | 2025 | EF SET English Certificate, C1 Advanced (70/100) | EF SET |
 
+## Outside security
+
+I was a state-level karate champion. I speak English (C1) and Hindi.
+
 ## Get in touch
 
-The quickest way to reach me is [email](mailto:rajulgupta97@gmail.com) or [LinkedIn](https://linkedin.com/in/rajul-gupta-5b87a0188/). I'm based in London and available for interviews in person or online.
+Email or LinkedIn is the quickest way to reach me. I'm in London and happy to interview in person or online.
 
 <sub>Profile views: <img src="https://komarev.com/ghpvc/?username=rajul97&style=flat-square&color=F5B400&label=views" alt="Profile view count" height="16"></sub>
