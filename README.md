@@ -7,7 +7,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2000&pause=800&color=00FF41&center=true&vCenter=true&width=800&lines=🛡️+658+Alerts+Generated.+0+Missed.+0+Regrets.;⚡+Wazuh+%7C+Splunk+%7C+MITRE+ATT%26CK+%7C+Kali+Linux;☁️+AWS+%7C+Azure+%7C+GCP+%7C+Firebase+%7C+Firestore;🔍+I+simulate+threats.+I+detect+them.+I+document+them.;💀+Root+Shell+Obtained.+uid%3D0+(lab+only%2C+obviously);🇬🇧+Open+to+Work+—+London%2C+UK)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2000&pause=800&color=00FF41&center=true&vCenter=true&width=800&lines=🛡️+660%2B+Lab+Alerts+Triaged+%26+Documented;⚡+Wazuh+%7C+Splunk+%7C+MITRE+ATT%26CK+%7C+Kali+Linux;☁️+AWS+%7C+Azure+%7C+GCP+%7C+Firebase+%7C+Firestore;🔍+I+simulate+threats.+I+detect+them.+I+document+them.;💀+Root+Shell+Obtained.+uid%3D0+(lab+only%2C+obviously);🇬🇧+Open+to+Work+—+London%2C+UK)](https://git.io/typing-svg)
 
 <br/>
 
@@ -15,15 +15,9 @@
 [![GitHub](https://img.shields.io/badge/GitHub-00ff41?style=for-the-badge&logo=github&logoColor=0a0e1a&labelColor=0a0e1a)](https://github.com/rajul97)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0e1a)](https://linkedin.com/in/rajul-gupta-5b87a0188/)
 [![Stack Overflow](https://img.shields.io/badge/StackOverflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white&labelColor=0a0e1a)](https://stackoverflow.com/users/29157714/rajul-gupta)
+[![Portfolio](https://img.shields.io/badge/Portfolio-rajul97.github.io-00ff41?style=for-the-badge&logo=githubpages&logoColor=0a0e1a&labelColor=0a0e1a)](https://rajul97.github.io/)
+[![3D Portfolio](https://img.shields.io/badge/3D_Portfolio-Ghost_Signal-4fc3f7?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=0a0e1a)](https://rajul97.github.io/london-ghost-signal/)
 [![Gmail](https://img.shields.io/badge/Gmail-ea4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0e1a)](mailto:rajulgupta97@gmail.com)
-
-<!-- SOCIAL LINKS -->
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&labelColor=0a0e1a)](https://twitter.com/rajul_dev)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0a0e1a)](https://instagram.com/_rajul____)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0a0e1a)](https://youtube.com/@rajulseth-b7z)
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a0e1a)](https://discord.gg/Yc6wGF2a)
-[![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white&labelColor=0a0e1a)](https://www.twitch.tv/rajul11)
-[![Snapchat](https://img.shields.io/badge/Snapchat-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black&labelColor=0a0e1a)](https://www.snapchat.com/add/rajul977)
 
 ![Views](https://komarev.com/ghpvc/?username=rajul97&color=00ff41&style=for-the-badge&label=PROFILE+VIEWS&labelColor=0a0e1a)
 
@@ -63,13 +57,26 @@
   ├─ EVOLUTION ───────────────────────────────────────────────────────┤
     Home lab. Kali Linux. Metasploit. Nmap. Wireshark.
     Wazuh SIEM deployed. Detection rules written from scratch.
-    658 alerts triaged. 0 missed. 0 false negatives slipped through.
+    660+ alerts triaged across 5 simulated attacks, mapped to ATT&CK.
   ├─ NOW ─────────────────────────────────────────────────────────────┤
     I don't read about attacks.       I simulate them.
     I don't read about detection.     I build the rules.
     I don't study incident response.  I run the playbooks.
   └───────────────────────────────────────────────────────────────────┘
 ```
+
+---
+
+## `$ ls ~/projects --featured`
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🧠 **[ThreatIQ](https://github.com/rajul97/ThreatIQ)** | AI-assisted threat intel platform: IOC extraction, enrichment from 10 intel feeds, MITRE ATT&CK mapping, Sigma rules, PDF reports | Python · Flask · Claude API · JWT · SQLite |
+| 🛡️ **[Home SOC Lab](https://github.com/rajul97/home-soc-lab)** | 5 attacks from Kali detected by Wazuh and analysed in Splunk; custom detection rules and dashboard | Wazuh · Splunk · Kali · Metasploit |
+| 🔒 **[SecureLab Lite](https://github.com/rajul97/SecureLab-Lite-1)** | Find an SSH weakness with Nmap, harden Ubuntu and Windows 10, prove the fix with a re-scan | VMware · Nmap · Linux / Windows hardening |
+| 🎣 **[Phishing Email Analysis](https://github.com/rajul97/task2-phishing-email-analysis)** | SOC-style investigation: SPF/DKIM/DMARC, IOCs, verdict and response | Email security · MITRE T1566 |
+| 🔐 **[MFA Auth System](https://github.com/rajul97/MFA)** | TOTP MFA with QR enrolment, backup codes, rate limiting and audit log | Python · pyotp |
+| 🌃 **[London: Ghost Signal](https://github.com/rajul97/london-ghost-signal)** | My portfolio as a 3D game, [play it here](https://rajul97.github.io/london-ghost-signal/) | Three.js · Vite |
 
 ---
 
@@ -204,35 +211,7 @@
 
 <div align="center">
 
-<img height="195em" src="https://github-readme-stats.vercel.app/api?username=rajul97&theme=chartreuse-dark&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&icon_color=00ff41&title_color=00ff41&text_color=4fc3f7&bg_color=0d1117&border_radius=8&rank_icon=github" />
-
-<img height="195em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajul97&theme=chartreuse-dark&hide_border=true&layout=compact&title_color=00ff41&text_color=4fc3f7&bg_color=0d1117&border_radius=8&langs_count=8" />
-
-</div>
-
-<div align="center">
-
 <img width="72%" src="https://streak-stats.demolab.com?user=rajul97&theme=dark&hide_border=true&background=0d1117&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&sideLabels=4fc3f7&dates=4fc3f7&border_radius=8" />
-
-</div>
-
----
-
-## `$ cat activity-graph.log`
-
-<div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=rajul97&theme=react-dark&bg_color=0d1117&color=00ff41&line=1b3a6b&point=00ff41&area=true&hide_border=true)
-
-</div>
-
----
-
-## `$ cat trophies.txt`
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=rajul97&theme=matrix&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=4)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
@@ -259,7 +238,7 @@
 ║  [+] STATUS       ║  🟢 Open to Work · UK Auth    ║                               ║
 ║  [+] LOCATION     ║  London, UK 🇬🇧                ║  rajulgupta97@gmail.com       ║
 ║  [+] TARGET ROLES ║  SOC · Security · Cloud Sec   ║  github.com/rajul97           ║
-║  [+] CLEARANCE    ║  Available for DV/SC roles    ║  linkedin: rajul-gupta        ║
+║  [+] FOCUS        ║  Blue Team · Detection Eng.   ║  linkedin: rajul-gupta        ║
 ╚═══════════════════╩══════════════════════════════╩═══════════════════════════════╝
 ```
 
@@ -270,6 +249,6 @@
 <br/>
 
 <!-- ANIMATED FOOTER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e1a,30:0d1b2e,70:003300,100:00ff41&height=150&section=footer&text=%5B%20Stay%20Curious.%20Stay%20Dangerous.%20%5D&fontSize=24&fontColor=00ff41&fontAlignY=65&animation=twinkling&desc=rajulgupta97%40gmail.com%20%7C%20London%2C%20UK%20%F0%9F%87%AC%F0%9F%87%A7%20%7C%20github.com%2Frajul97&descSize=13&descColor=4fc3f7&descAlignY=82"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e1a,30:0d1b2e,70:003300,100:00ff41&height=150&section=footer&text=%5B%20Stay%20Curious.%20Stay%20Secure.%20%5D&fontSize=24&fontColor=00ff41&fontAlignY=65&animation=twinkling&desc=rajulgupta97%40gmail.com%20%7C%20London%2C%20UK%20%F0%9F%87%AC%F0%9F%87%A7%20%7C%20github.com%2Frajul97&descSize=13&descColor=4fc3f7&descAlignY=82"/>
 
 </div>
