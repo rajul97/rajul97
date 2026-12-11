@@ -10,7 +10,7 @@ I'm Rajul, a CompTIA Security+ certified MSc Cybersecurity and Digital Forensics
 > [!NOTE]
 > I'm looking for Junior SOC Analyst, SOC Analyst (L1) or Junior Cyber Security Analyst roles in London, hybrid or remote across the UK. I have the right to work in the UK.
 
-[Portfolio](https://rajul97.github.io/) · [LinkedIn](https://linkedin.com/in/rajulgupta-cybersecurity/) · [Email](mailto:rajulgupta97@gmail.com) · [3D portfolio](https://rajul97.github.io/london-ghost-signal/)
+[Portfolio](https://rajul97.github.io/) · [LinkedIn](https://linkedin.com/in/rajulgupta-cybersecurity/) · [Email](mailto:rajul.gupta.security@gmail.com) · [3D portfolio](https://rajul97.github.io/london-ghost-signal/)
 
 ## Three projects worth your time
 
