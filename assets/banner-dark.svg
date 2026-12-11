@@ -1,13 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
-<title id="title">Rajul Gupta, SOC analyst in London</title>
+<style>.chip{animation:in .5s ease-out backwards}@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.dot{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.chip{animation:none}.dot{animation:none}}</style>
+<title id="title">Rajul Gupta, CompTIA Security+ certified MSc cybersecurity student in London, targeting junior SOC analyst roles</title>
 <desc id="desc">MITRE ATT&amp;CK tactics with the techniques covered in my labs highlighted: T1190 and T1566 initial access, T1059 execution, T1110 credential access, T1046 discovery, T1498 impact.</desc>
 <rect width="1200" height="420" rx="14" fill="#0E1726"/>
 <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
 <text x="56" y="104" font-size="64" font-weight="700" fill="#E6EDF5" letter-spacing="-1">Rajul Gupta</text>
-<text x="56" y="148" font-size="24" fill="#8A9BB3">SOC analyst in London. I attack my own lab, then build the detections that catch it.</text>
-<rect x="858" y="66" width="286" height="38" rx="19" fill="none" stroke="#3CC8B4" stroke-width="1.5"/>
-<circle cx="882" cy="85" r="6" fill="#3CC8B4"/>
-<text x="898" y="91" font-size="17" fill="#3CC8B4">Open to SOC roles in the UK</text>
+<text x="56" y="148" font-size="24" fill="#8A9BB3">Security+ certified MSc student in London. I attack my own lab, then detect it.</text>
+<rect x="844" y="66" width="300" height="38" rx="19" fill="none" stroke="#3CC8B4" stroke-width="1.5"/>
+<circle class="dot" cx="868" cy="85" r="6" fill="#3CC8B4"/>
+<text x="884" y="91" font-size="17" fill="#3CC8B4">Open to junior SOC roles, UK</text>
 <rect x="56.0" y="206" width="72.1" height="168" rx="6" fill="#152238"/>
 <text x="92.1" y="228" font-size="12" text-anchor="middle" fill="#8A9BB3" font-weight="400">Recon</text>
 <rect x="134.1" y="206" width="72.1" height="168" rx="6" fill="#152238"/>
@@ -16,14 +17,17 @@
 <rect x="212.3" y="206" width="72.1" height="168" rx="6" fill="#152238"/>
 <text x="248.4" y="228" font-size="12" text-anchor="middle" fill="#E6EDF5" font-weight="600">Initial</text>
 <text x="248.4" y="243" font-size="12" text-anchor="middle" fill="#E6EDF5" font-weight="600">access</text>
+<g class="chip" style="animation-delay:0.40s">
 <rect x="217.3" y="334" width="62.1" height="30" rx="5" fill="#F5B400"/>
-<text x="248.4" y="354" font-size="13" font-weight="700" text-anchor="middle" fill="#0E1726">T1190</text>
+<text x="248.4" y="354" font-size="13" font-weight="700" text-anchor="middle" fill="#0E1726">T1190</text></g>
+<g class="chip" style="animation-delay:0.65s">
 <rect x="217.3" y="298" width="62.1" height="30" rx="5" fill="#F5B400"/>
-<text x="248.4" y="318" font-size="13" font-weight="700" text-anchor="middle" fill="#0E1726">T1566</text>
+<text x="248.4" y="318" font-size="13" font-weight="700" text-anchor="middle" fill="#0E1726">T1566</text></g>
 <rect x="290.4" y="206" width="72.1" height="168" rx="6" fill="#152238"/>
 <text x="326.5" y="228" font-size="12" text-anchor="middle" fill="#E6EDF5" font-weight="600">Execution</text>
+<g class="chip" style="animation-delay:0.90s">
 <rect x="295.4" y="334" width="62.1" height="30" rx="5" fill="#F5B400"/>
-<text x="326.5" y="354" font-size="13" font-weight="700" text-anchor="middle" fill="#0E1726">T1059</text>
+<text x="326.5" y="354" font-size="13" font-weight="700" text-anchor="middle" fill="#0E1726">T1059</text></g>
 <rect x="368.6" y="206" width="72.1" height="168" rx="6" fill="#152238"/>
 <text x="404.6" y="228" font-size="12" text-anchor="middle" fill="#8A9BB3" font-weight="400">Persistence</text>
 <rect x="446.7" y="206" width="72.1" height="168" rx="6" fill="#152238"/>
@@ -35,12 +39,14 @@
 <rect x="603.0" y="206" width="72.1" height="168" rx="6" fill="#152238"/>
 <text x="639.1" y="228" font-size="12" text-anchor="middle" fill="#E6EDF5" font-weight="600">Credential</text>
 <text x="639.1" y="243" font-size="12" text-anchor="middle" fill="#E6EDF5" font-weight="600">access</text>
+<g class="chip" style="animation-delay:1.15s">
 <rect x="608.0" y="334" width="62.1" height="30" rx="5" fill="#F5B400"/>
-<text x="639.1" y="354" font-size="13" font-weight="700" text-anchor="middle" fill="#0E1726">T1110</text>
+<text x="639.1" y="354" font-size="13" font-weight="700" text-anchor="middle" fill="#0E1726">T1110</text></g>
 <rect x="681.1" y="206" width="72.1" height="168" rx="6" fill="#152238"/>
 <text x="717.2" y="228" font-size="12" text-anchor="middle" fill="#E6EDF5" font-weight="600">Discovery</text>
+<g class="chip" style="animation-delay:1.40s">
 <rect x="686.1" y="334" width="62.1" height="30" rx="5" fill="#F5B400"/>
-<text x="717.2" y="354" font-size="13" font-weight="700" text-anchor="middle" fill="#0E1726">T1046</text>
+<text x="717.2" y="354" font-size="13" font-weight="700" text-anchor="middle" fill="#0E1726">T1046</text></g>
 <rect x="759.3" y="206" width="72.1" height="168" rx="6" fill="#152238"/>
 <text x="795.4" y="228" font-size="12" text-anchor="middle" fill="#8A9BB3" font-weight="400">Lateral</text>
 <text x="795.4" y="243" font-size="12" text-anchor="middle" fill="#8A9BB3" font-weight="400">movement</text>
@@ -53,7 +59,8 @@
 <text x="1029.8" y="228" font-size="12" text-anchor="middle" fill="#8A9BB3" font-weight="400">Exfiltration</text>
 <rect x="1071.9" y="206" width="72.1" height="168" rx="6" fill="#152238"/>
 <text x="1107.9" y="228" font-size="12" text-anchor="middle" fill="#E6EDF5" font-weight="600">Impact</text>
+<g class="chip" style="animation-delay:1.65s">
 <rect x="1076.9" y="334" width="62.1" height="30" rx="5" fill="#F5B400"/>
-<text x="1107.9" y="354" font-size="13" font-weight="700" text-anchor="middle" fill="#0E1726">T1498</text>
+<text x="1107.9" y="354" font-size="13" font-weight="700" text-anchor="middle" fill="#0E1726">T1498</text></g>
 <text x="56" y="402" font-size="13" fill="#8A9BB3">MITRE ATT&amp;CK tactics. Highlighted: techniques I have simulated or detected in my labs and tools.</text>
 </g></svg>
