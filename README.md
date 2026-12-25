@@ -5,7 +5,7 @@
 
 # Junior SOC analyst candidate in London
 
-I'm Rajul, a CompTIA Security+ certified MSc Cybersecurity and Digital Forensics student at the University of Wales Trinity Saint David in London. I run a home SOC lab where I attack my own machines from Kali Linux and write the Wazuh rules and Splunk searches that catch those attacks. My dissertation measures how much tuning cuts false positives in Microsoft Sentinel identity detections.
+I'm Rajul, a CompTIA Security+ certified MSc Cybersecurity and Digital Forensics student at the University of Wales Trinity Saint David in London. I run a home SOC lab where I attack my own machines from Kali Linux and send the Wazuh alerts to Splunk. I'm now retesting my detection rules. My dissertation measures how much tuning cuts false positives in Microsoft Sentinel identity detections.
 
 > [!NOTE]
 > I'm looking for Junior SOC Analyst, SOC Analyst (L1) or Junior Cyber Security Analyst roles in London, hybrid or remote across the UK. I have the right to work in the UK.
@@ -14,23 +14,23 @@ I'm Rajul, a CompTIA Security+ certified MSc Cybersecurity and Digital Forensics
 
 ## Three projects worth your time
 
-### [Home SOC Lab](https://github.com/rajul97/home-soc-lab): five attacks, each one detected
+### [Home SOC Lab](https://github.com/rajul97/home-soc-lab): five attacks, and a detection review
 
-I ran five attacks from Kali against Metasploitable 2 and DVWA, then checked what Wazuh actually caught. Built-in rules fired on every failed login but never said "brute force", so I wrote four custom parent rules that turn hundreds of single events into one alert with a clear name. Wazuh forwards everything to Splunk, where a five-panel dashboard shows alert trends, source IPs and the rules that fire most.
+I ran five attacks from Kali against Metasploitable 2 and DVWA, and four of them worked. Wazuh forwards its alerts to Splunk, where a five-panel dashboard shows alert trends, source IPs and the rules that fire most. When I reviewed my evidence, it did not show Wazuh detecting the attacks, and my four custom rules did not do what their names said. I'm now rebuilding and testing them.
 
 ```mermaid
 flowchart LR
     K[Kali Linux<br/>attacker] -->|Nmap, Hydra,<br/>Metasploit, SQLMap| T[Metasploitable 2<br/>+ DVWA]
-    T -->|logs| W[Wazuh manager<br/>4 custom rules]
+    T -.->|logs, being retested| W[Wazuh manager]
     H[Windows 11 host<br/>Wazuh agent] -->|logs| W
     W -->|syslog| S[Splunk<br/>5-panel dashboard]
 ```
 
-| Tactic | Technique | How I simulated it | What caught it |
-|---|---|---|---|
-| Discovery | [T1046](https://attack.mitre.org/techniques/T1046/) Network service discovery | Nmap SYN scan | Wazuh rule 100002, level 8 |
-| Credential access | [T1110.001](https://attack.mitre.org/techniques/T1110/001/) Password guessing | Hydra against SSH and FTP | Rules 100001 and 100003, level 10 |
-| Initial access | [T1190](https://attack.mitre.org/techniques/T1190/) Exploit public-facing application | vsftpd 2.3.4 backdoor, SQL injection on DVWA | Rule 100004 (root login, level 12) and web attack events |
+| Tactic | Technique | How I simulated it |
+|---|---|---|
+| Discovery | [T1046](https://attack.mitre.org/techniques/T1046/) Network service discovery | Nmap SYN scan |
+| Credential access | [T1110.001](https://attack.mitre.org/techniques/T1110/001/) Password guessing | Hydra against SSH and FTP |
+| Initial access | [T1190](https://attack.mitre.org/techniques/T1190/) Exploit public-facing application | vsftpd 2.3.4 backdoor, SQL injection on DVWA |
 
 ### [ThreatIQ](https://github.com/rajul97/ThreatIQ): IOC triage in one step
 
@@ -50,7 +50,7 @@ More: [SecureLab Lite](https://github.com/rajul97/SecureLab-Lite-1) (found SSH a
 
 ## Something I learned the hard way
 
-The first time I scanned my lab with Nmap, Wazuh raised hundreds of alerts for that one scan. Every alert was correct, and none of them helped, because nobody can read hundreds of alerts about the same event. That's why my custom rules group the noise into one alert with a name an analyst can act on.
+I once blamed an Nmap scan for hundreds of alerts. The most common ones on my dashboard were really Wazuh's own configuration checks. Now I check the rule number before I explain an alert.
 
 <a href="https://rajul97.github.io/london-ghost-signal/"><img src="https://raw.githubusercontent.com/rajul97/london-ghost-signal/main/img/og.jpg" width="100%" alt="London: Ghost Signal, my portfolio as a 3D game. A rainy night-time London street where each building opens one of my projects."></a>
 
