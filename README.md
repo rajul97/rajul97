@@ -1,110 +1,64 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v2.svg">
-  <img src="assets/banner-light-v2.svg" width="100%" alt="Rajul Gupta, CompTIA Security+ certified MSc student in London, open to junior SOC roles. MITRE ATT&CK tactics with the techniques covered in my labs highlighted: T1190 and T1566 initial access, T1059 execution, T1110 credential access, T1046 discovery and T1498 impact.">
-</picture>
+<a href="https://rajul97.github.io/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/lab-still.png">
+    <img src="assets/lab.webp" width="100%" alt="Rajul Gupta, junior SOC analyst. A 3D model of my home lab slowly turns: a Kali laptop, a practice server, Wazuh, a Splunk screen and a Windows PC. The red cable between the server and Wazuh is broken.">
+  </picture>
+</a>
 
-# Junior SOC analyst candidate in London
+I build security labs, attack them, and check what the logs really show. I'm studying for an MSc in Cybersecurity and Digital Forensics in London, and I'm CompTIA Security+ certified.
 
-I'm Rajul, a CompTIA Security+ certified MSc Cybersecurity and Digital Forensics student at the University of Wales Trinity Saint David in London. I run a home SOC lab where I attack my own machines from Kali Linux and send the Wazuh alerts to Splunk. I'm now retesting my detection rules. My dissertation measures how much tuning cuts false positives in Microsoft Sentinel identity detections.
+**I'm looking for a junior SOC analyst role** in London, or hybrid or remote in the UK. I have the right to work in the UK.
 
-> [!NOTE]
-> I'm looking for Junior SOC Analyst, SOC Analyst (L1) or Junior Cyber Security Analyst roles in London, hybrid or remote across the UK. I have the right to work in the UK.
+### [Portfolio](https://rajul97.github.io/) · [CV](https://rajul97.github.io/Rajul_Gupta_CV.pdf) · [LinkedIn](https://linkedin.com/in/rajulgupta-cybersecurity/) · [Email](mailto:rajul.gupta.security@gmail.com)
 
-[Portfolio](https://rajul97.github.io/) · [LinkedIn](https://linkedin.com/in/rajulgupta-cybersecurity/) · [Email](mailto:rajul.gupta.security@gmail.com)
+## Can you spot what's wrong with this email?
 
-## Three projects worth your time
+<a href="https://rajul97.github.io/#projects"><img src="assets/phishing.webp" width="100%" alt="A practice PayPal email with three suspicious parts underlined in red: the sender's address, the failed email checks and the link. Beside it are my notes on each one, and two buttons for a verdict: phishing or looks fine."></a>
 
-### [Home SOC Lab](https://github.com/rajul97/home-soc-lab): five attacks, and a detection review
+I took a fake PayPal email apart, from the sender's address to the hidden email checks. [Try it yourself](https://rajul97.github.io/#projects), then read [my full analysis](https://github.com/rajul97/task2-phishing-email-analysis).
 
-I ran five attacks from Kali against Metasploitable 2 and DVWA, and four of them worked. Wazuh forwards its alerts to Splunk, where a five-panel dashboard shows alert trends, source IPs and the rules that fire most. When I reviewed my evidence, it did not show Wazuh detecting the attacks, and my four custom rules did not do what their names said. I'm now rebuilding and testing them.
+## Projects
 
-```mermaid
-flowchart LR
-    K[Kali Linux<br/>attacker] -->|Nmap, Hydra,<br/>Metasploit, SQLMap| T[Metasploitable 2<br/>+ DVWA]
-    T -.->|logs, being retested| W[Wazuh manager]
-    H[Windows 11 host<br/>Wazuh agent] -->|logs| W
-    W -->|syslog| S[Splunk<br/>5-panel dashboard]
-```
+### [Home SOC lab](https://github.com/rajul97/home-soc-lab)
 
-| Tactic | Technique | How I simulated it |
-|---|---|---|
-| Discovery | [T1046](https://attack.mitre.org/techniques/T1046/) Network service discovery | Nmap SYN scan |
-| Credential access | [T1110.001](https://attack.mitre.org/techniques/T1110/001/) Password guessing | Hydra against SSH and FTP |
-| Initial access | [T1190](https://attack.mitre.org/techniques/T1190/) Exploit public-facing application | vsftpd 2.3.4 backdoor, SQL injection on DVWA |
+I ran five attacks from Kali Linux, and four of them worked. I had also written that Wazuh detected them all. When I checked my evidence, it didn't show that. The practice server's logs weren't reaching Wazuh, and my four rules didn't do what their names said.
 
-### [ThreatIQ](https://github.com/rajul97/ThreatIQ): IOC triage in one step
+That's the broken red cable in the picture. Fixing it and testing new rules is my next job.
 
-Checking one suspicious IP normally means five browser tabs. ThreatIQ takes an IP, domain, URL, file hash or raw log line, queries 10 threat-intel sources in parallel (VirusTotal, AbuseIPDB, GreyNoise, OTX and others), maps what it finds to MITRE ATT&CK, drafts Sigma rules and writes a PDF report. It's a Flask app with JWT login, account lockout and rate limiting, and it's still in development.
+`Wazuh` `Splunk` `Kali Linux` `Nmap` `Hydra` `Metasploit` `SQLMap`
 
-### [Phishing email analysis](https://github.com/rajul97/task2-phishing-email-analysis): a full investigation
+### Fewer false alarms in Microsoft Sentinel
 
-A PayPal look-alike email from `paypa1.com`, traced through failed SPF, DKIM and DMARC checks and a mismatched sending IP. The write-up ends with the IOCs, a verdict and the response steps a SOC would take.
+My MSc project. I'm comparing a simplified Microsoft password spray rule with tuned versions, using test accounts I control. It's in progress, so there are no results to share yet.
 
-More: [SecureLab Lite](https://github.com/rajul97/SecureLab-Lite-1) (found SSH accepting passwords, hardened it, proved the fix with a re-scan) · [Network Traffic Analyzer](https://github.com/rajul97/Network-Traffic-Analyzer) (SYN flood and port scan detection with Scapy) · [MFA Auth System](https://github.com/rajul97/MFA) (TOTP with backup codes and rate limiting)
+`Microsoft Sentinel` `KQL` `Microsoft Entra ID`
 
-## What I'm working on now
+### [SecureLab Lite](https://github.com/rajul97/SecureLab-Lite-1)
 
-- My dissertation, on reducing false positives in Microsoft Sentinel identity detection rules. I'm comparing Microsoft's out-of-the-box analytics rules with tuned versions for Microsoft Entra ID attacks on the same stored logs, using normal sign-ins and controlled password spraying against my own test accounts. I'll measure precision, recall, F1-score, false positives per day and mean time to detect. No results yet.
-- Studying for Microsoft SC-200 and working through the TryHackMe SOC Level 1 path.
-- Building an enterprise network lab secured with a Check Point gateway, with firewall policies, IPS, Identity Awareness and Active Directory behind it.
+I scanned a server, found that SSH accepted passwords, fixed it, and scanned again to prove the fix worked.
 
-## Something I learned the hard way
+`Ubuntu` `Windows` `Nmap`
 
-I once blamed an Nmap scan for hundreds of alerts. The most common ones on my dashboard were really Wazuh's own configuration checks. Now I check the rule number before I explain an alert.
+### Tools I've written
 
-## Skills
-
-| Area | Tools and techniques |
+| Tool | What it does |
 |---|---|
-| Detection and monitoring | Splunk (SPL, dashboards), Wazuh, Microsoft Sentinel and KQL, Wireshark, custom detection rules, alert triage, Sigma, MITRE ATT&CK |
-| Offensive testing | Kali Linux, Nmap, Metasploit, Hydra, SQLMap, Burp Suite |
-| Identity and access | SailPoint, Active Directory, Group Policy, MFA, RBAC |
-| Networks and cloud | Check Point (Gaia, SmartConsole), firewalls, DNS and DHCP, Google Cloud, AWS, Azure, Docker |
-| Programming | Python, JavaScript, React Native, SQL, Bash |
-
-## Experience
-
-| When | Role | What I did |
-|---|---|---|
-| May 2026 to now | Customer Assistant (part-time), Tesco, London | Alongside my MSc |
-| Jul to Sep 2025 | Associate Security Consultant (intern), Seth Champaran House, remote | Found and documented vulnerabilities in client-facing web infrastructure, wrote security documentation and applied baseline hardening |
-| Apr to Jun 2025 | Associate Security Consultant (intern), Diaas, remote | SailPoint access reviews and role assignments, user and Group Policy administration in Windows Server and Active Directory, MFA and RBAC policies, OSINT for threat modelling |
-| Feb to Aug 2024 | Frontend Developer, WebMobril Gaming Studioz | React Native apps on Firebase and Google Cloud, DNS changes and live deployments |
-| Jul to Dec 2023 | Data Associate, Relay Human Cloud | Data filtering, Excel reporting and lead analytics |
-
-## Education
-
-| When | Qualification |
-|---|---|
-| Feb 2026 to now | MSc Cybersecurity and Digital Forensics, University of Wales Trinity Saint David, London |
-| 2019 to 2023 | B.Tech Computer Science (Cloud Technology and Information Security), Medicaps University, grade 7.70 |
+| [ThreatIQ](https://github.com/rajul97/ThreatIQ) | Looks up a suspicious address, file hash or log line and drafts a report with AI help. In development. |
+| [Network Traffic Analyzer](https://github.com/rajul97/Network-Traffic-Analyzer) | Watches live traffic for port scans and SYN floods. |
+| [MFA login](https://github.com/rajul97/MFA) | Adds one-time codes, backup codes and rate limiting to a login. |
 
 ## Certifications
 
-CompTIA Security+ (Dec 2026), KQL 101 (KC7 Foundation) and Fortinet Certified Associate in Cybersecurity, plus seven more.
-
-<details>
-<summary>All 10 certifications</summary>
-
-| Year | Certification | Issuer |
+| Certification | From | |
 |---|---|---|
-| 2026 | CompTIA Security+ (valid to Dec 2029) | CompTIA |
-| 2026 | KQL 101 | KC7 Foundation |
-| 2026 | Fortinet Certified Associate in Cybersecurity | Fortinet |
-| 2026 | Introduction to Critical Infrastructure Protection | OPSWAT Academy |
-| 2026 | Docker Foundations Professional Certificate | Docker, Inc. |
-| 2026 | Cisco Network Security: Core Security Concepts | LinkedIn Learning |
-| 2025 | Executive Certification in Cyber Security and Ethical Hacking | iHUB DivyaSampark, IIT Roorkee |
-| 2025 | Junior Cybersecurity Analyst Career Path | Cisco |
-| 2025 | Google Cloud Cybersecurity Certificate | Google |
-| 2025 | Cybersecurity Fundamentals | IBM |
+| CompTIA Security+ ce | CompTIA | [Verify](https://www.credly.com/badges/61460226-5414-44fa-b831-ebbf1159ea6a/public_url) |
+| Fortinet Certified Associate Cybersecurity | Fortinet | [Verify](https://www.credly.com/badges/3a3bc86c-b8ff-4362-84d7-55bc0cc5d548/public_url) |
+| Security Analyst I | KC7 Foundation | [Verify](https://kc7cyber.com/badges/earned/108392) |
+| Junior Cybersecurity Analyst Career Path | Cisco | [Verify](https://www.credly.com/badges/891c341c-8efa-4ed8-84e9-0e0cbefc1f38/public_url) |
+| Ethical Hacker | Cisco | [Verify](https://www.credly.com/badges/26e7c481-f835-4761-afcf-979f4bf630f6/public_url) |
 
-Credential IDs are on [LinkedIn](https://linkedin.com/in/rajulgupta-cybersecurity/) and my [portfolio](https://rajul97.github.io/#certs).
+I'm now studying for Microsoft SC-200 and working through TryHackMe SOC Level 1.
 
-</details>
+## Say hello
 
-## Outside the lab
-
-In 2026 I went to Cyberscape in Kingston and the TryHackMe AI Odyssey CTF in London. I was a state-level karate champion, and I speak English (C1) and Hindi.
-
-Email or LinkedIn is the quickest way to reach me. I'm in London and happy to interview in person or online.
+[Email me](mailto:rajul.gupta.security@gmail.com) or message me on [LinkedIn](https://linkedin.com/in/rajulgupta-cybersecurity/). I'm happy to talk through any of this work, including the parts I got wrong.
