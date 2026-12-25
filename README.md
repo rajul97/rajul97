@@ -10,7 +10,7 @@ I'm Rajul, a CompTIA Security+ certified MSc Cybersecurity and Digital Forensics
 > [!NOTE]
 > I'm looking for Junior SOC Analyst, SOC Analyst (L1) or Junior Cyber Security Analyst roles in London, hybrid or remote across the UK. I have the right to work in the UK.
 
-[Portfolio](https://rajul97.github.io/) · [LinkedIn](https://linkedin.com/in/rajulgupta-cybersecurity/) · [Email](mailto:rajul.gupta.security@gmail.com) · [3D portfolio](https://rajul97.github.io/london-ghost-signal/)
+[Portfolio](https://rajul97.github.io/) · [LinkedIn](https://linkedin.com/in/rajulgupta-cybersecurity/) · [Email](mailto:rajul.gupta.security@gmail.com)
 
 ## Three projects worth your time
 
@@ -51,10 +51,6 @@ More: [SecureLab Lite](https://github.com/rajul97/SecureLab-Lite-1) (found SSH a
 ## Something I learned the hard way
 
 I once blamed an Nmap scan for hundreds of alerts. The most common ones on my dashboard were really Wazuh's own configuration checks. Now I check the rule number before I explain an alert.
-
-<a href="https://rajul97.github.io/london-ghost-signal/"><img src="https://raw.githubusercontent.com/rajul97/london-ghost-signal/main/img/og.jpg" width="100%" alt="London: Ghost Signal, my portfolio as a 3D game. A rainy night-time London street where each building opens one of my projects."></a>
-
-My portfolio is also a game. Walk a rainy London street at night, open a case file in each building, and try the alert triage drill: five SIEM alerts, and you decide which are real. The skills terminal takes real commands too. [Play London: Ghost Signal](https://rajul97.github.io/london-ghost-signal/), or use its plain view if you're short on time.
 
 ## Skills
 
